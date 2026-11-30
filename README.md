@@ -44,9 +44,8 @@ Building, learning, breaking things, and improving one commit at a time.
 | Python | 🌱 Currently Learning |
 | HTML / CSS | 🔜 Planned |
 | Javascript | 🔜 Planned |
-| SQL / MySQL | 🔜 Planned |
+| SQL | 🔜 Planned |
 | PostgreSQL | 🔜 Planned |
-| JavaScript | 🔜 Planned |
 | FastAPI | 🔜 Planned |
 | React | 🔜 Planned |
 | Docker | 🔜 Planned |
