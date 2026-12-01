@@ -65,6 +65,18 @@ Building, learning, breaking things, and improving one commit at a time.
 - [ ] Become a job-ready developer
 
 ---
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://github-stats-extended.vercel.app/api?username=Rjhayyy&show_icons=true&theme=github_dark&hide_border=true">
+  <img src="https://github-stats-extended.vercel.app/api?username=Rjhayyy&show_icons=true&theme=default&hide_border=true" width="100%" alt="GitHub Stats">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://streak-stats.demolab.com/?user=Rjhayyy&theme=dark&hide_border=true">
+  <img src="https://streak-stats.demolab.com/?user=Rjhayyy&theme=default&hide_border=true" width="100%" alt="GitHub Streak">
+</picture>
+
 
 ## 📂 Featured Projects
 
