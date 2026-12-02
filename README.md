@@ -41,8 +41,8 @@ Building, learning, breaking things, and improving one commit at a time.
 | Technology | Status |
 |---|---|
 | Git & GitHub | ✅ Fundamentals Completed |
-| Python | 🌱 Currently Learning |
-| HTML / CSS | 🔜 Planned |
+| Python | ✅ Fundamentals Completed |
+| HTML / CSS | 🌱 Currently Learning |
 | Javascript | 🔜 Planned |
 | SQL | 🔜 Planned |
 | PostgreSQL | 🔜 Planned |
