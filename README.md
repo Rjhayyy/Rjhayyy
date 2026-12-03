@@ -15,7 +15,7 @@ Building, learning, breaking things, and improving one commit at a time.
 
 ## 🧑‍💻 About Me
 
-- 🌱 Currently learning **Python**
+- 🌱 Currently learning **HTML and CSS**
 - 💻 Working towards becoming a **Backend Developer | Full Stack Developer**
 - 🎯 Focused on building practical projects and improving my problem-solving skills
 - 📚 Learning something new every day
