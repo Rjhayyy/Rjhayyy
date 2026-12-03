@@ -57,7 +57,7 @@ Building, learning, breaking things, and improving one commit at a time.
 - [x] Strengthen my Python programming fundamentals
 - [x] Learn Git and GitHub fundamentals
 - [ ] Improve problem-solving and debugging skills
-- [ ] Build independent Python projects
+- [x] Build independent Python projects
 - [ ] Learn SQL and database management
 - [ ] Learn backend development with FastAPI
 - [ ] Understand frontend-backend integration
