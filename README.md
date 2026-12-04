@@ -36,19 +36,28 @@ Building, learning, breaking things, and improving one commit at a time.
 
 ---
 
+
 ## 📈 My Learning Journey
 
 | Technology | Status |
 |---|---|
 | Git & GitHub | ✅ Fundamentals Completed |
 | Python | ✅ Fundamentals Completed |
-| HTML / CSS | 🌱 Currently Learning |
-| Javascript | 🔜 Planned |
+| HTML | 🌱 Currently Learning |
+| CSS | 🔜 Planned |
+| Tailwind CSS | 🔜 Planned |
+| JavaScript | 🔜 Planned |
+| TypeScript | 🔜 Planned |
+| React | 🔜 Planned |
+| Next.js | 🔜 Planned |
 | SQL | 🔜 Planned |
 | PostgreSQL | 🔜 Planned |
 | FastAPI | 🔜 Planned |
-| React | 🔜 Planned |
+| SQLAlchemy | 🔜 Planned |
+| Authentication & Security | 🔜 Planned |
+| Full-Stack Integration | 🔜 Planned |
 | Docker | 🔜 Planned |
+| Deployment | 🔜 Planned |
 
 ---
 
@@ -56,13 +65,18 @@ Building, learning, breaking things, and improving one commit at a time.
 
 - [x] Strengthen my Python programming fundamentals
 - [x] Learn Git and GitHub fundamentals
-- [ ] Improve problem-solving and debugging skills
 - [x] Build independent Python projects
-- [ ] Learn SQL and database management
-- [ ] Learn backend development with FastAPI
+- [ ] Improve problem-solving and debugging skills
+- [ ] Learn HTML and CSS
+- [ ] Learn JavaScript and TypeScript
+- [ ] Understand React fundamentals and Next.js
+- [ ] Learn SQL and PostgreSQL
+- [ ] Learn backend development with FastAPI and SQLAlchemy
+- [ ] Implement authentication and security
 - [ ] Understand frontend-backend integration
+- [ ] Learn Docker and application deployment
 - [ ] Build and deploy full-stack applications
-- [ ] Become a job-ready developer
+- [ ] Become a job-ready full-stack developer
 
 ---
 <picture>
