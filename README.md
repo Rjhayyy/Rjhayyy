@@ -43,8 +43,8 @@ Building, learning, breaking things, and improving one commit at a time.
 |---|---|
 | Git & GitHub | ✅ Fundamentals Completed |
 | Python | ✅ Fundamentals Completed |
-| HTML | 🌱 Currently Learning |
-| CSS | 🔜 Planned |
+| HTML | ✅ Fundamentals Completed |
+| CSS | 🌱 Currently Learning 
 | Tailwind CSS | 🔜 Planned |
 | JavaScript | 🔜 Planned |
 | TypeScript | 🔜 Planned |
