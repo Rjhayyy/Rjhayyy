@@ -67,7 +67,7 @@ Building, learning, breaking things, and improving one commit at a time.
 - [x] Learn Git and GitHub fundamentals
 - [x] Build independent Python projects
 - [ ] Improve problem-solving and debugging skills
-- [ ] Learn HTML and CSS
+- [x] Learn HTML and CSS
 - [ ] Learn JavaScript and TypeScript
 - [ ] Understand React fundamentals and Next.js
 - [ ] Learn SQL and PostgreSQL
