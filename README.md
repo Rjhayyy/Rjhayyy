@@ -26,7 +26,7 @@ Building, learning, breaking things, and improving one commit at a time.
 ## 🛠️ Languages & Tools
 
 ### Programming Languages
-[![Languages](https://skillicons.dev/icons?i=java,py,php,html,css,bash,mysql)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=java,py,php,html,css,tailwind,bash,mysql)](https://skillicons.dev)
 
 ### Development Tools
 [![Tools](https://skillicons.dev/icons?i=vscode,pycharm,eclipse,sublime,git,github)](https://skillicons.dev)
