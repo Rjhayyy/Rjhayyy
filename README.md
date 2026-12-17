@@ -52,8 +52,8 @@ Building, learning, breaking things, and improving one commit at a time.
 | Next.js | 🔜 Planned |
 | SQL | 🔜 Planned |
 | PostgreSQL | 🔜 Planned |
-| FastAPI | 🔜 Planned |
-| SQLAlchemy | 🔜 Planned |
+| NestJS | 🔜 Planned |
+| Prisma ORM | 🔜 Planned |
 | Authentication & Security | 🔜 Planned |
 | Full-Stack Integration | 🔜 Planned |
 | Docker | 🔜 Planned |
