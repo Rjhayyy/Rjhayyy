@@ -44,9 +44,9 @@ Building, learning, breaking things, and improving one commit at a time.
 | Git & GitHub | ✅ Fundamentals Completed |
 | Python | ✅ Fundamentals Completed |
 | HTML | ✅ Fundamentals Completed |
-| CSS | 🌱 Currently Learning 
-| Tailwind CSS | 🔜 Planned |
-| JavaScript | 🔜 Planned |
+| CSS | ✅ Fundamentals Completed |
+| Tailwind CSS | ✅ Fundamentals Completed |
+| JavaScript | 🌱 Currently Learning |
 | TypeScript | 🔜 Planned |
 | React | 🔜 Planned |
 | Next.js | 🔜 Planned |
