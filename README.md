@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hey, I'm Rjhay👋
+# Hey, I'm Rjhay 👋
 
 ### Aspiring Backend Developer | Full-Stack Learner
 
