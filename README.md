@@ -3,7 +3,7 @@
 
 # Hey, I'm Rjhay 👋
 
-### Aspiring Backend Developer | Full-Stack Learner
+### Backend Developer | Full-Stack Learner
 
 Building, learning, breaking things, and improving one commit at a time.
 
@@ -15,7 +15,7 @@ Building, learning, breaking things, and improving one commit at a time.
 
 ## 🧑‍💻 About Me
 
-- 🌱 Currently learning **HTML and CSS**
+- 🌱 Currently learning **JavaScript**
 - 💻 Working towards becoming a **Backend Developer | Full Stack Developer**
 - 🎯 Focused on building practical projects and improving my problem-solving skills
 - 📚 Learning something new every day
@@ -58,6 +58,7 @@ Building, learning, breaking things, and improving one commit at a time.
 | Full-Stack Integration | 🔜 Planned |
 | Docker | 🔜 Planned |
 | Deployment | 🔜 Planned |
+| System Designs | 🔜 Planned |
 
 ---
 
@@ -70,12 +71,13 @@ Building, learning, breaking things, and improving one commit at a time.
 - [x] Learn HTML and CSS
 - [ ] Learn JavaScript and TypeScript
 - [ ] Understand React fundamentals and Next.js
-- [ ] Learn SQL and PostgreSQL
-- [ ] Learn backend development with FastAPI and SQLAlchemy
+- [ ] Learn PostgreSQL
+- [ ] Learn backend development with NestJS and Prisma ORM
 - [ ] Implement authentication and security
 - [ ] Understand frontend-backend integration
 - [ ] Learn Docker and application deployment
 - [ ] Build and deploy full-stack applications
+- [ ] Learn System Designs
 - [ ] Become a job-ready full-stack developer
 
 ---
